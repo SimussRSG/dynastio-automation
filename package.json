@@ -1,0 +1,25 @@
+{
+  "name": "dynastio-automation",
+  "version": "1.0.0",
+  "description": "Zero-dependency Dynast.io API, Automation & Macro Engine",
+  "type": "module",
+  "main": "src/server.mjs",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "lint": "node scripts/lint.mjs"
+  },
+  "keywords": [
+    "dynastio",
+    "automation",
+    "macros",
+    "cron",
+    "webhook",
+    "nodejs"
+  ],
+  "license": "UNLICENSED",
+  "private": true
+}
